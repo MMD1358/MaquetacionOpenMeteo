@@ -1,0 +1,188 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagina {
+    width: 80%;
+    margin: 0 auto;
+}
+
+body {
+    background-color: #010717;
+}
+
+.cabecera {
+    background-color: #010717;
+    display: flex;
+    padding: 20px;
+}
+
+.cabecera_1 a {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.cabecera_2 {
+    margin-left: auto;
+    display: flex;
+}
+
+.cabecera_2 a {
+    display: flex;
+    fill: white;
+    margin-right: 10px;
+}
+
+.cabecera_2 a {
+    width: 25px;
+    display: grid;
+    align-items: center;
+}
+
+.cabecera_2 div {
+    font-size: xx-large;
+}
+
+.cabecera_2 div {
+    color: rgb(86, 86, 86);
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.cabecera_2 a {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.cabecera_1_meteo {
+    border-radius: 7px;
+    padding: 12px;
+    background-color: transparent;
+    border-radius: 10px;
+}
+
+.cabecera a {
+    color: white;
+    text-decoration: none;
+}
+
+.imagen {
+    background-image: url(https://open-meteo.com/images/backgrounds/convective_clouds.webp);
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px #010717;
+}
+
+.imagen_container div {
+    width: 300px;
+    margin: 10px;
+}
+
+main {
+    text-align: center;
+    color: white;
+}
+
+.boton_1 {
+    margin-top: 30px;
+    border-radius: 7px;
+    border: 0;
+    padding: 8px;
+    color: white;
+    background-color: rgb(36, 106, 225);
+    margin-right: 5px;
+}
+
+.boton_2 {
+    border-radius: 7px;
+    border: solid 1px white;
+    padding: 8px;
+    color: white;
+    background-color: transparent;
+    margin-left: 5px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: left;
+}
+
+.card_imagen {
+    background-color: rgb(36, 106, 225);
+    padding: 10px;
+    border-radius: 10px;
+    height: 35px;
+    margin-right: 10px;
+}
+
+.card_imagen {
+    display: inline-block;
+}
+
+.card_titulo {
+    display: inline-block;
+}
+
+.cards p {
+    padding-right: 50px;
+}
+
+.card:nth-of-type(4) h1 {
+    fill: white;
+    height: 35;
+    width: 35px;
+}
+
+.imagen_2 {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 4px #010717;
+}
+
+.imagen_container_2 div {
+    margin: 10px;
+}
+
+.links {
+    margin-top: 75px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: left;
+}
+
+.links_columna {
+    width: 70%;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+}
+
+.links div {
+    padding: 5px;
+}
+
+.links_columna div:first-of-type {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+footer {
+    font-size: smaller;
+    color: rgb(112, 122, 131);
+    text-align: center;
+    padding-bottom: 5%;
+    padding-top: 2%;
+}
