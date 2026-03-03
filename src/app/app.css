@@ -1,0 +1,17 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: 80%;
+  margin: 0 auto;
+}
+
+body {
+  background-color: #010717;
+}
+
+main {
+  text-align: center;
+  color: white;
+}

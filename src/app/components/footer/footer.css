@@ -1,0 +1,32 @@
+.links {
+  margin-top: 75px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: left;
+}
+
+.links_column {
+  width: 70%;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+}
+
+.links li {
+  padding: 5px;
+}
+
+.links_column li:first-of-type {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+footer p {
+  font-size: smaller;
+  color: rgb(112, 122, 131);
+  text-align: center;
+  padding-bottom: 5%;
+  padding-top: 2%;
+}

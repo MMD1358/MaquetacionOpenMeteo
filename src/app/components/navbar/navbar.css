@@ -1,0 +1,45 @@
+.header {
+  background-color: #010717;
+  display: flex;
+  padding: 20px;
+}
+
+.header_section1 a {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.header_section2 {
+  margin-left: auto;
+  display: flex;
+}
+
+.header_section2 a {
+  display: flex;
+  fill: white;
+  margin-right: 10px;
+  width: 25px;
+  display: grid;
+  align-items: center;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.header_section2 div {
+  font-size: xx-large;
+  color: rgb(86, 86, 86);
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.header_section1_meteo {
+  border-radius: 7px;
+  padding: 12px;
+  background-color: transparent;
+  border-radius: 10px;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+}

@@ -1,0 +1,48 @@
+<footer>
+  <nav class="links">
+    <div class="links_column">
+      <h3>Open-Meteo</h3>
+      <ul>
+        @for (link of links1; track $index) {
+          <li>
+            <a href="#">{{ link }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div class="links_column">
+      <h3>Weather APIs</h3>
+      <ul>
+        @for (link of links2; track $index) {
+          <li>
+            <a href="#">{{ link }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div class="links_column">
+      <h3>Other APIs</h3>
+      <ul>
+        @for (link of links3; track $index) {
+          <li>
+            <a href="#">{{ link }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div class="links_column">
+      <h3>External</h3>
+      <ul>
+        @for (link of links4; track $index) {
+          <li>
+            <a href="#">{{ link }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+  </nav>
+  <p>© 2022-2026 Copyright: Open-Meteo.com</p>
+</footer>

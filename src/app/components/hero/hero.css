@@ -1,0 +1,21 @@
+.hero {
+  background-image: url(https://open-meteo.com/images/backgrounds/convective_clouds.webp);
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 2px 2px 4px #010717;
+}
+
+.hero_container div {
+  width: 300px;
+  margin: 10px;
+}
+
+main {
+  text-align: center;
+  color: white;
+}
